@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About — Streetwear Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page">
+    <header class="site-header">
+      <div class="container">
+        <h1 class="logo"><a href="index.html" class="link-fade"><span class="accent">Street</span>wear</a></h1>
+        <nav class="nav">
+          <a href="shop.html" class="nav-link">Shop</a>
+          <a href="about.html" class="nav-link active">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <button id="darkToggle" class="dark-toggle" aria-label="Toggle dark mode"><span class="icon">🌙</span></button>
+          <button id="cartToggle" class="cart-button" aria-label="Open cart">🛒<span id="cartCount" class="cart-count">0</span></button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container about-section">
+      <h2>About the brand</h2>
+      <p>Minimal, premium, expressive. This template is ready for your first drop — fast static deploys, no backend required.</p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Streetwear Store.</p>
+      </div>
+    </footer>
+
+    <!-- CART OVERLAY -->
+    <div id="cartOverlay" class="cart-overlay" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="cart">
+        <h2 id="cartTitle">Your Cart</h2>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-footer">
+          <p>Total: $<span id="cartTotal">0.00</span></p>
+          <button id="checkoutButton" class="checkout-button">Checkout</button>
+          <button id="closeCart" class="close-cart">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

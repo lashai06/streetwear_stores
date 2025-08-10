@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Streetwear Store — Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page">
+    <header class="site-header">
+      <div class="container">
+        <h1 class="logo"><a href="index.html" class="link-fade"><span class="accent">Street</span>wear</a></h1>
+        <nav class="nav">
+          <a href="shop.html" class="nav-link">Shop</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <button id="darkToggle" class="dark-toggle" aria-label="Toggle dark mode"><span class="icon">🌙</span></button>
+          <button id="cartToggle" class="cart-button" aria-label="Open cart">🛒<span id="cartCount" class="cart-count">0</span></button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-layers">
+          <div class="hero-gradient"></div>
+          <img src="images/hero-blob.svg" alt="" class="hero-blob" aria-hidden="true"/>
+          <div class="hero-noise"></div>
+        </div>
+        <div class="hero-content reveal">
+          <h2 class="headline">Bold Colors. Original Graphics.</h2>
+          <p class="sub">Designed for the streets. Built for drops.</p>
+          <div class="cta-row">
+            <a class="cta-button primary" href="shop.html">Shop the Drop</a>
+            <a class="cta-button ghost" href="about.html">Our Story</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURE STRIP -->
+      <section class="feature-strip">
+        <div class="strip-item reveal"><span class="dot"></span> Premium feel, minimal layout</div>
+        <div class="strip-item reveal"><span class="dot"></span> Fast static deploys</div>
+        <div class="strip-item reveal"><span class="dot"></span> Ready for real checkout later</div>
+      </section>
+
+      <!-- FEATURED PREVIEW (placeholders) -->
+      <section class="featured-section container">
+        <h3 class="section-title reveal">Featured Preview</h3>
+        <div class="featured-grid">
+          <article class="card reveal tilt">
+            <div class="card-art"></div>
+            <h4>Graphic Tee (Placeholder)</h4>
+            <p class="muted">$24.99</p>
+          </article>
+          <article class="card reveal tilt">
+            <div class="card-art alt"></div>
+            <h4>Comfy Hoodie (Placeholder)</h4>
+            <p class="muted">$39.99</p>
+          </article>
+          <article class="card reveal tilt">
+            <div class="card-art blue"></div>
+            <h4>Denim Jacket (Placeholder)</h4>
+            <p class="muted">$59.99</p>
+          </article>
+        </div>
+        <div class="center">
+          <a class="cta-button ghost" href="shop.html">Browse All</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Streetwear Store.</p>
+      </div>
+    </footer>
+
+    <!-- CART OVERLAY -->
+    <div id="cartOverlay" class="cart-overlay" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="cart">
+        <h2 id="cartTitle">Your Cart</h2>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-footer">
+          <p>Total: $<span id="cartTotal">0.00</span></p>
+          <button id="checkoutButton" class="checkout-button">Checkout</button>
+          <button id="closeCart" class="close-cart">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
